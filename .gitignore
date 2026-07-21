@@ -1,0 +1,26 @@
+# OS-specific files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and databases
+*.log
+*.sqlite
+
+# IDEs and editors
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Gemini / Antigravity temporary files
+.agents/
+.gemini/
+.system_generated/
+tmp/
+scratch/
+*.tmp
+*.bak
